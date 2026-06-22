@@ -1,0 +1,3 @@
+display_name: Store Screenshot Assets
+short_description: Store screenshots with verified frames
+default_prompt: Use $store-screenshot-assets to create App Store or Play Store screenshots from these app screens, verify dimensions, and save outputs in a separate folder.
